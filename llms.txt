@@ -1,0 +1,11 @@
+# KairoX Historian
+
+> KairoX Historian (KairoX for short) is a new-generation, open-source data historian for plants, grids and fleets: a time-series database written in Rust that stores its data in Apache Cassandra 5. It runs on Linux, has a web UI and a REST API that KairosDB 1.3 clients can use, and is licensed under Apache-2.0.
+
+## Documentation
+
+- [Page list](https://kairox-db.github.io/KairoX/llms.txt): every documentation page with a one-line description
+- [All pages in one file](https://kairox-db.github.io/KairoX/llms-full.txt): the full text of the documentation
+- [Introduction](https://kairox-db.github.io/KairoX/docs/introduction/): what KairoX Historian is and who it is for
+- [One-step install](https://kairox-db.github.io/KairoX/install/one-step/): KairoX and Cassandra on one Linux server
+- [Source code](https://github.com/KairoX-DB/KairoX): the KairoX repository
